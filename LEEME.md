@@ -23,6 +23,7 @@ assets/img/             · imágenes optimizadas en WebP (hero, doctora, equipo 
 | --- | --- | --- |
 | `logo.webp`, `dra-sandra.webp`, `equipo/*`, `editorial/{armonizacion-facial,labios,hifu,neuroskin,capilar,contacto,resultados-ambiente}.webp` | Imágenes publicadas por la propia clínica en `doctorasandrahermida.com` | Material propio de la clínica; requiere autorización de la clínica para publicación definitiva |
 | `hero-beauty.webp` | Unsplash, `photo-1616394584738-fc6e612e71b9`, *Beauty Center*, de engin akyurt | Unsplash License (uso comercial permitido, sin atribución obligatoria) |
+| `og-image.jpg` | Recorte 1200×630 derivado de `hero-beauty.webp` para Open Graph / Twitter Card | Misma licencia que el origen |
 | `editorial/filosofia.webp` | StockSnap, código `JF6DZWDDO3` (vía Openverse) | CC0 |
 | `editorial/capilar-ambiente.webp` | StockSnap, código `PBIACLTCLJ` (vía Openverse) | CC0 |
 
